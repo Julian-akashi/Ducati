@@ -1,0 +1,39 @@
+<section class="perfil">
+  <div class="wrapper">
+    <mat-drawer-container>
+      <mat-drawer #drawer mode='over' position="start">
+        <app-left-sidebar (cerrar)="drawer.toggle()"></app-left-sidebar>
+    </mat-drawer>
+    <app-header-app (drawer)="drawer.toggle()"></app-header-app>
+
+    <div class="body-perfil">
+      <div class="eslogan {{isMobile()}}">
+        <div class="line-color">
+            <div class="vertical-line" style="height: 111px;"></div>
+        </div>
+        <div class="title-link">
+            <span>Otoño 2025</span>
+        </div>
+      </div>
+      <div class="section-img">
+        <!--Imagen-->
+        <img src="/assets/images/perfil.png" class="yo">
+        <!--Nombre-->
+        <span class="txt"></span>
+      </div>
+      <div class="section-datos">
+        <span class="txt">Materia</span>
+        <span class="txt-normal">Desarrollo de Sitios Web</span>
+      </div>
+      <div class="section-datos">
+        <span class="txt">Alumno</span>
+        <span class="txt-normal">Julian Gerardo Tenahua Olaya</span>
+      </div>
+
+    </div>
+    <div class="footer">
+      <app-footer-app></app-footer-app>
+    </div>
+    </mat-drawer-container>
+  </div>
+</section>

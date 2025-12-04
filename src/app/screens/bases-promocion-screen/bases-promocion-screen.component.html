@@ -1,0 +1,74 @@
+<section class="bases-promocion">
+  <div class="wrapper">
+      <mat-drawer-container>
+          <mat-drawer #drawer mode='over' position="start">
+              <app-left-sidebar (cerrar)="drawer.toggle()"></app-left-sidebar>
+          </mat-drawer>
+          <app-header-app (drawer)="drawer.toggle()"></app-header-app>
+          <!-- Sección del body donde se muestra todo el contenido -->
+          <div class="body-home">
+              <div class="section-image">
+                  <img src="/assets/images/header2.jpg" class="header-img">
+                  <div class="eslogan {{isMobile()}}">
+                      <div class="line-color">
+                          <div class="vertical-line" style="height: 111px;"></div>
+                      </div>
+                      <div class="title-link">
+                          <span>BASES DE LA PROMOCIÓN</span>
+                      </div>
+                  </div>
+              </div>
+              <div class="section-bases">
+                  <div class="num-bases">
+                      <img src="/assets/images/1-compra-titulo.png" class="compra-1">
+                      <div class="text-and-image">
+                          <span class="txt-normal">productos participantes</span>
+                          <img src="/assets/images/logo-marcas.png" class="logo-mini">
+                      </div>
+                      <span class="txt-bold mt-1">en Liverpool/Devlyn</span>
+                  </div>
+
+                  <div class="num-bases">
+                      <img src="/assets/images/2-registra-titulo.png" class="compra-2">
+                      <span class="txt-normal">todos tus códigos en el sitio</span>
+                      <span class="txt-bold">www.acelerayganaconcarrera.com.mx</span>
+                  </div>
+
+                  <div class="num-bases">
+                      <img src="/assets/images/3-acumula-titulo.png" class="compra-3">
+                      <span class="txt-normal">puntos con cada compra y juega por puntos extras</span>
+                  </div>
+
+                  <div class="num-bases">
+                      <img src="/assets/images/4-gana-titulo.png" class="compra-4">
+                      <span class="txt-normal">
+                          Una&nbsp;<span class="txt-bold">Moto Ducati</span>&nbsp;al finalizar la promoción
+                      </span>
+                      <div class="mt-4 mb-4">
+                          <img src="/assets/images/moto.png" class="moto-img">
+                      </div>
+                      <div>
+                        <p>
+                        Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of 
+                        classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin 
+                        professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, 
+                        consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, 
+                        discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of "de Finibus 
+                        Bonorum et Malorum" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise 
+                        on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, 
+                        "Lorem ipsum dolor sit amet..", comes from a line in section 1.10.32.The standard chunk of Lorem 
+                        Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 
+                        from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, 
+                        accompanied by English versions from the 1914 translation by H. Rackham.
+                        </p>
+                      </div>
+                  </div>
+              </div>
+              <div class="footer">
+                  <app-footer-app></app-footer-app>
+              </div>
+          </div>
+      </mat-drawer-container>
+      <!-- Se cierra el sidebar -->
+  </div>
+</section>
