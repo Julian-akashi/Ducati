@@ -1,2 +1,2 @@
-# carrera-webapp-hw
- Proyecto Herramientas-Web
+# carrera-webapp
+Proyecto extra de desarrollo de sitios web
